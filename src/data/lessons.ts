@@ -51,7 +51,6 @@ const enkeltrick: Lesson = {
     headline: "Auflegen. Selbst zurückrufen.",
     text: "Leg auf und ruf dein Familienmitglied unter der Nummer an, die du schon lange kennst. Echte Verwandte verstehen das.",
   },
-
 };
 
 export const lessons: Lesson[] = [enkeltrick];
@@ -59,38 +58,3 @@ export const lessons: Lesson[] = [enkeltrick];
 export function getLesson(slug: string): Lesson | undefined {
   return lessons.find((lesson) => lesson.slug === slug);
 }
-
-export type ScamTopic = { slug: string; title: string; teaser: string };
-
-/** Die sechs Maschen. Eine Lektion ist verfügbar, sobald sie in `lessons` steht. */
-export const scamTopics: ScamTopic[] = [
-  { slug: "enkeltrick", title: "Enkeltrick", teaser: enkeltrick.teaser },
-  {
-    slug: "schockanruf",
-    title: "Schockanruf",
-    teaser:
-      "Ein weinender Anrufer, ein angeblicher Unfall und eine Kaution, die sofort fällig ist.",
-  },
-  {
-    slug: "falsche-polizei",
-    title: "Falsche Polizei",
-    teaser: "Angebliche Beamte wollen dein Geld oder deinen Schmuck „in Sicherheit bringen“.",
-  },
-  {
-    slug: "falscher-bankberater",
-    title: "Falscher Bankberater",
-    teaser:
-      "Jemand von „deiner Bank“ bittet um eine TAN oder einen Code, um dein Konto zu schützen.",
-  },
-  {
-    slug: "hallo-mama",
-    title: "„Hallo Mama“ per WhatsApp",
-    teaser:
-      "Eine Nachricht von einer neuen Nummer – und kurz darauf die Bitte um eine Überweisung.",
-  },
-  {
-    slug: "gewinnversprechen",
-    title: "Gewinnversprechen",
-    teaser: "Du hast angeblich gewonnen, sollst aber vorher eine Gebühr bezahlen.",
-  },
-];
